@@ -1,5 +1,5 @@
 {
-  "name": "@arielbk/anki-mcp",
+  "name": "@iflow-mcp/arielbk_anki-mcp",
   "mcpName": "io.github.arielbk/anki-mcp",
   "version": "0.4.2",
   "description": "MCP server for integrating with Anki flashcards through conversational AI",
@@ -24,7 +24,7 @@
     "url": "https://github.com/arielbk/anki-mcp/issues"
   },
   "bin": {
-    "anki-mcp": "dist/index.js"
+    "iflow-mcp-arielbk-anki-mcp": "dist/index.js"
   },
   "files": [
     "dist",

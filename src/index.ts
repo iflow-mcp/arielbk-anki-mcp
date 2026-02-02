@@ -116,7 +116,7 @@ async function main() {
         // Recommend enabling DNS rebinding protection for local servers
         // enableDnsRebindingProtection: true,
         // allowedHosts: ['127.0.0.1', 'localhost'],
-      });
+      }) as any;
 
       const server = createServer();
 
